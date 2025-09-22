@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý xóa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        select, input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #dc3545;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #c82333;
+        }
+        .warning {
+            color: #dc3545;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Xóa Sản Phẩm</h2>
+        <form id="deleteProductForm" onsubmit="return confirmDeleteProduct()">
+            <div class="form-group">
+                <label for="productId">Mã sản phẩm:</label>
+                <input type="text" id="productId" name="productId" required>
+            </div>
+            <div class="form-group">
+                <label for="productName">Tên sản phẩm:</label>
+                <input type="text" id="productName" name="productName" required>
+            </div>
+            <div class="form-group">
+                <label for="deleteReason">Lý do xóa:</label>
+                <select id="deleteReason" name="deleteReason" required>
+                    <option value="">Chọn lý do xóa</option>
+                    <option value="outOfStock">Hết hàng</option>
+                    <option value="discontinued">Ngừng kinh doanh</option>
+                    <option value="error">Lỗi dữ liệu</option>
+                    <option value="other">Khác</option>
+                </select>
+            </div>
+            <p class="warning">Lưu ý: Hành động này không thể hoàn tác!</p>
+            <button type="submit">Xóa Sản Phẩm</button>
+        </form>
+    </div>
+
+    <div class="container">
+        <h2>Xóa Người Dùng</h2>
+        <form id="deleteUserForm" onsubmit="return confirmDeleteUser()">
+            <div class="form-group">
+                <label for="userId">Mã người dùng:</label>
+                <input type="text" id="userId" name="userId" required>
+            </div>
+            <div class="form-group">
+                <label for="userName">Tên người dùng:</label>
+                <input type="text" id="userName" name="userName" required>
+            </div>
+            <div class="form-group">
+                <label for="userDeleteReason">Lý do xóa:</label>
+                <select id="userDeleteReason" name="userDeleteReason" required>
+                    <option value="">Chọn lý do xóa</option>
+                    <option value="inactive">Không hoạt động</option>
+                    <option value="requested">Theo yêu cầu người dùng</option>
+                    <option value="violation">Vi phạm điều khoản</option>
+                    <option value="other">Khác</option>
+                </select>
+            </div>
+            <p class="warning">Lưu ý: Hành động này không thể hoàn tác!</p>
+            <button type="submit">Xóa Người Dùng</button>
+        </form>
+    </div>
+
+    <script>
+        function confirmDeleteProduct() {
+            const productName = document.getElementById('productName').value;
+            return confirm(`Bạn có chắc chắn muốn xóa sản phẩm "${productName}" không?`);
+        }
+
+        function confirmDeleteUser() {
+            const userName = document.getElementById('userName').value;
+            return confirm(`Bạn có chắc chắn muốn xóa người dùng "${userName}" không?`);
+        }
+    </script>
+</body>
+</html>

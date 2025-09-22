@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="DEMO_WEBSITE_MAKING">
+        <meta name="keyswords" content="HTML,CSS,JavaScript,JS">
+        <meta name="author" content="Pham_Quang_Minh">
+        <meta http-equiv="refresh" content="500">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+        <script src="https://kit.fontawesome.com/f094.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+
+        <title>CREATE WEB</title>
+        <link rel="stylesheet" href="index.css">
+        <!-- <link rel="stylesheet" href="test.css"> -->
+    </head>
+    <body>
+        <section class="Cart-Order" id="Cart-Order">
+            <button id="cart-offdisplay"><i class="fa-solid fa-x"></i></button>
+            <div class="cart-order-overall">
+                <h1 class="cart-title">Your Cart</h1>
+                <span class="cart-order-num">2</span>
+            </div>
+            <div class="cart-details">
+                <div class="cart-product" id="cart-product-1">
+                    <div class="product-name-and-description">
+                        <h4 class="product-name">Grey Hoodie</h4>
+                        <small class="product-description">Brief description</small>
+                    </div>
+                    <span class="product-price">$12</span>
+                </div>
+                <div class="cart-product" id="cart-product-2">
+                    <div class="product-name-and-description">
+                        <h4 class="product-name">Dog Food</h4>
+                        <small class="product-description">Brief description</small>
+                    </div>
+                    <span class="product-price">$8</span>
+                </div>
+                <div class="cart-total-payment">
+                    <h4 class="cart-total">Total(USD)</h4>
+                    <span class="cart-total">$20</span>
+                </div>
+                <button class="checkout-payment-btn">Continue to checkout</button>
+            </div>
+        </section>
+        <header>
+            <div class="hearder">
+                <a href="index.html">
+                    <img class="logo" src="images/logo.png" alt="logo">
+                </a>
+                <input type="search" class="search" placeholder="Search For More Than 10,000 Products">
+                <div class="contact" style="margin-right: 70px;">
+                    <p>Phone</p>
+                    <h3>+980-34984-089</h3>
+                </div>
+                <div class="contact">
+                    <p>Email</p>
+                    <h3>Waggy@Gmail.Com</h3>
+                </div>
+            </div>
+        </header>
+        <hr>
+        <section class="Main-menu">
+            <select id="choose">
+                <option>Shop by Category</option>
+                <option>Clothes</option>
+                <option>Equip</option>
+                <option>Food</option>
+                <option>Toy</option>
+            </select>
+            <nav class="menu">
+                <a class="menu_child" href="index.html" style="color: rgb(212, 153, 94);">Home</a>
+                
+                <select class="menu_child_option">
+                        <option disabled selected>Pages</option>
+                        <option class="menu_child_option_child"> About Us</option>
+                        <option class="menu_child_option_child"> Shop</option>
+                        <option class="menu_child_option_child"> Single Product</option>
+                        <option class="menu_child_option_child"> Cart</option>
+                        <option class="menu_child_option_child"> Wishlist</option>
+                        <option class="menu_child_option_child"> Checkout</option>
+                        <option class="menu_child_option_child"> Blog</option>
+                        <option class="menu_child_option_child"> Single Post</option>
+                        <option class="menu_child_option_child"> Contact</option>
+                        <option class="menu_child_option_child"> FAQs</option>
+                        <option class="menu_child_option_child"> Account</option>
+                        <option class="menu_child_option_child"> Thankyou</option>
+                        <option class="menu_child_option_child"> Error 404</option>
+                        <option class="menu_child_option_child"> Styles</option>
+
+                </select>
+
+                <a class="menu_child" href="notfound.html">Shop</a>
+                <a class="menu_child" href="notfound.html">Blog</a>
+                <a class="menu_child" href="notfound.html">Contact</a>
+                <a class="menu_child" href="notfound.html">Others</a>
+                <a class="menu_child" href="notfound.html" style="font-weight: bold;font-size: 20px;">GET PRO</a>
+            </nav>
+            <nav class="icon">
+                <a class="icon_child" href="login.html"><i class="fas fa-user"></i></a>
+                <a class="icon_child" href="login.html"><i class="fas fa-heart"></i></a>
+                <a class="icon_child" id='cart-shopping'><i class="fa-solid fa-cart-shopping"></i></a>
+                <a class="icon_child" id="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            </nav>
+        </section>
+        <section id="greeting">      
+        </section>
+        <section id="banner">
+            <div class="main-banner">
+                <div class="slides">
+                    <div class="slide">
+                        <div class="banner">
+                            <img src="images/banner-img.png" alt="banner of pages.Img is't loaded" style="margin-left: 70px;transform: scale(0.9);">
+                        </div>
+                        <div class="banner" style="margin-top: 200px;">
+                            <p class="sale-banner"style="color:rgb(236, 184, 132);font-size: 18px;margin:0px 50px">SAVE 10-20% OFF</p>
+                            <p class="title-banner">Best Destination</p>
+                            <p class="title-banner">For <span style="color: rgb(215, 166, 118);">Your Pets</span></p>
+                            <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="banner">
+                            <img src="images/banner-img2.png" alt="banner of pages.Img is't loaded" style="margin-left: 70px;transform: scale(0.9);">
+                        </div>
+                        <div class="banner" style="margin-top: 200px;">
+                            <p style="color:rgb(236, 184, 132);font-size: 18px;margin:0px 50px">SAVE 10-20% OFF</p>
+                            <p class="title-banner">A Paradise</p>
+                            <p class="title-banner">For <span style="color: rgb(215, 166, 118);">Furry Friends</span></p>
+                            <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="banner">
+                            <img src="images/banner-img3.png" alt="banner of pages.Img is't loaded" style="margin-left: 70px;transform: scale(0.9);">
+                        </div>
+                        <div class="banner" style="margin-top: 200px;">
+                            <p style="color:rgb(236, 184, 132);font-size: 18px;margin:0px 50px">SAVE 10-20% OFF</p>
+                            <p class="title-banner">Best Clothes</p>
+                            <p class="title-banner">For <span style="color: rgb(215, 166, 118);">Your Pets</span></p>
+                            <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="left_right">
+                    <div class="btn-left btn"><i class="fa-solid fa-chevron-left"></i></div>
+                    <div class="btn-right btn"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="order_slide">
+                    <div class="order order-0 active"></div>
+                    <div class="order order-1"></div>
+                    <div class="order order-2"></div>
+                </div>
+            </div>
+        </section>
+        <section class="animals">
+            <div class="animals-shop">
+                <div class="animals-icon">
+                    <i class="fa-solid fa-bowl-rice" onclick="window.scrollTo({top:0,behavior:'smooth'});"></i>
+                </div>
+                <p class="animals-icon-name">Foodies</p>
+            </div>
+            <div class="animals-shop">
+                <div class="animals-icon">
+                    <i class="fa-solid fa-dove" onclick="window.scrollTo({top:0,behavior:'smooth'});"></i>
+                </div>
+                <p class="animals-icon-name">Bird Shop</p>
+            </div>
+            <div class="animals-shop">
+                <div class="animals-icon">
+                    <i class="fa-solid fa-dog" onclick="window.scrollTo({top:0,behavior:'smooth'});"></i>
+                </div>
+                <p class="animals-icon-name">Dog Shop</p>
+            </div>
+            <div class="animals-shop">
+                <div class="animals-icon">
+                    <i class="fa-solid fa-fish" onclick="window.scrollTo({top:0,behavior:'smooth'});"></i>
+                </div>
+                <p class="animals-icon-name">Fish Shop</p>
+            </div>
+            <div class="animals-shop">
+                <div class="animals-icon">
+                    <i class="fa-solid fa-cat" onclick="window.scrollTo({top:0,behavior:'smooth'});"></i>
+                </div>
+                <p class="animals-icon-name">Cat shop</p>
+            </div>  
+        </section>
+        <section class="shopping1">
+            <div class="pet-clothing">
+                <div class="pet-shopping-title">Pet Clothing</div>
+                <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="slide-show-items">
+                <div class="slides-items" id="slides-items-id">
+                    <!-- <div class="slide-item">
+                        <img src="images/item1.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <img src="images/item2.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <img src="images/item3.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <img src="images/item4.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <img src="images/item7.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide-item">
+                        <img src="images/item8.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+        <section class="shopping2">
+            <div class="pet-foodies">
+                <div class="pet-shopping-title">Pet Foodies</div>
+                <div class="filter-buttons">
+                    <button class="btn-filter" onclick="filterProducts('all')">All</button>
+                    <button class="btn-filter" onclick="filterProducts('dog')">Dog</button>
+                    <button class="btn-filter" onclick="filterProducts('cat')">Cat</button>
+                    <button class="btn-filter" onclick="filterProducts('bird')">Bird</button>
+                    <button class="btn-filter" onclick="filterProducts('fish')">Fish</button>
+                </div>
+                <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+                <div class="grid-items">
+                    <div class="slide2-item cat">
+                        <img src="images/item9.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item dog">
+                        <img src="images/item10.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item fish">
+                        <img src="images/item11.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item dog">
+                        <img src="images/item12.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item dog">
+                        <img src="images/item13.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item cat">
+                        <img src="images/item14.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item dog">
+                        <img src="images/item15.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item dog fish cat">
+                        <img src="images/item16.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item cat">
+                        <img src="images/item17.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item fish">
+                        <img src="images/item18.jpg" alt="item1.1" class="item-img" >
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item bird">
+                        <img src="images/item19.jpg" alt="item1.1" class="item-img" >
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide2-item bird">
+                        <img src="images/item20.webp" alt="item1.1" class="item-img" >
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="banner2">
+            <div class="banner2-title">
+                <p class="banner2-sale">UPTO 40% OFF</p>
+                <div class="banner2-title-text">Clearance Sale !!!</div>
+                <button class="btn-banner2" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <img src="images/banner-img2.png" alt="banner-img-supporting" class="banner2-img">
+        </section>
+        <section id="motto">
+            <div id="motto-slide-show">
+                <div class="motto " id="motto-1" >
+                    <div class="icon-decorate"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="motto-content">
+                        <p class="motto-text">At the core of our practice is the idea that cities are the
+                            incubators of our greatest achievements, and the best hope for a sustainable future.</p>
+                        <p class="motto-author">-Joshima Lin</p>
+                    </div>
+                </div>
+                <div class="motto" id="motto-2">
+                    <div class="icon-decorate"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="motto-content">
+                        <p class="motto-text">In the eyes of every animal, you find a reflection of pure, unconditional love and loyalty.
+                             They offer a silent companionship that speaks volumes about the depth of their affection and the strength of their bond with us."</p>
+                        <p class="motto-author">-Chat GPT</p>
+                    </div>
+                </div>
+                <div class="motto"  id="motto-3">
+                    <div class="icon-decorate"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="motto-content">
+                        <p class="motto-text">Caring for animals transcends mere acts of kindness.
+                             It is a profound expression of our humanity, revealing a compassionate spirit that seeks to nurture and protect those who depend on us for love and care.</p>
+                        <p class="motto-author">-Chat GPT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="motto-nav">
+                <a href="#motto-1" class="btn-motto btn-motto-1" onclick="displayButton('btn-motto-1')"></a>
+                <a href="#motto-2" class="btn-motto btn-motto-2" onclick="displayButton('btn-motto-2')"></a>
+                <a href="#motto-3" class="btn-motto btn-motto-3" onclick="displayButton('btn-motto-3')"></a>
+            </div>
+        </section>
+        <section class="shopping3">
+            <div class="pet-foodies">
+                <div class="pet-shopping-title">Best Selling Products</div>
+                <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">SHOP NOW <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+                <div class="grid-items">
+                    <div class="slide3-item">
+                        <img src="images/item5.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide3-item">
+                        <img src="images/item6.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide3-item">
+                        <img src="images/item7.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="slide3-item">
+                        <img src="images/item8.jpg" alt="item1.1" class="item-img">
+                        <p class="item-name">Grey Hoodie</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$18.00</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="register">
+            <div class="register-text">
+                <p style="color:rgb(50, 41, 36)">Get 20% Off On</p>
+                <p style="color:rgb(201, 145, 89)">First Purchase</p>
+            </div>
+                <input type="email" placeholder="Enter Your Email Address" class="register-type">
+                <input type="password" placeholder="Create Password" class="register-type">
+                <input type="password" placeholder="Repeat Password" class="register-type">
+                <div class="register-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+                REGISTER IT NOW
+                </div>
+        </section>
+        <section id="blog">
+            <div class="pet-clothing">
+                <div class="pet-shopping-title">Latest Blog Post</div>
+                <button class="btn-banner" onclick="window.scrollTo({top:0,behavior:'smooth'});">READ ALL <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+            <div class="blog-story">
+                <div class="blog-daily">
+                    <div class="blog-daily-image">
+                        <img src="images/blog1.jpg" alt="blog1" class="blog-img-status">
+                        <div class="blog-img-tag">20 <span style="font-size: 20px;color:rgb(85, 84, 84);">Feb</span></div>
+                    </div>
+                    <div class="blog-daily-cap">10 Reasons To Be Helpful Towards Any Animals</div>
+                    <div class="blog-daily-depicts">At the core of our practice is the idea that cities are the incubators of our greatest achievements, and the best hope for a sustainable future.</div>
+                    <div class="blog-daily-link" onclick="window.location.href='notfound.html'">READ MORE</div>
+                </div>
+                <div class="blog-daily">
+                    <div class="blog-daily-image">
+                        <img src="images/blog2.jpg" alt="blog1" class="blog-img-status">
+                        <div class="blog-img-tag">20 <span style="font-size: 20px;color:rgb(85, 84, 84);">Feb</span></div>
+                    </div>
+                    <div class="blog-daily-cap">10 Reasons To Be Helpful Towards Any Animals</div>
+                    <div class="blog-daily-depicts">In the eyes of every animal, you find a reflection of pure, unconditional love and loyalty. They offer a silent companionship that speaks volumes about the depth of their affection and the strength of their bond with us."</div>
+                    <div class="blog-daily-link" onclick="window.location.href='notfound.html'">READ MORE</div>
+                </div>
+                <div class="blog-daily">
+                    <div class="blog-daily-image">
+                        <img src="images/blog3.jpg" alt="blog1" class="blog-img-status">
+                        <div class="blog-img-tag">20 <span style="font-size: 20px;color:rgb(85, 84, 84);">Feb</span></div>
+                    </div>
+                    <div class="blog-daily-cap">10 Reasons To Be Helpful Towards Any Animals</div>
+                    <div class="blog-daily-depicts">Caring for animals transcends mere acts of kindness. It is a profound expression of our humanity, revealing a compassionate spirit that seeks to nurture and protect those who depend on us for love and care.</div>
+                    <div class="blog-daily-link" onclick="window.location.href='notfound.html'">READ MORE</div>
+                </div>
+            </div>
+        </section>
+        <section id="service-center">
+            <div class="service">
+                <div class="icon-service"><i class="fa-solid fa-truck"></i></div>
+                <div class="service-text" style="font-family:'Comic Sans MS',font-size:20px;">Free Delivery</div>
+                <div class="service-depicts" style="color:rgb(86, 86, 86)">Lorem ipsum dolor sit amet, consectetur adipi elit.</div>
+            </div>
+            <div class="service">
+                <div class="icon-service"><i class="fa-solid fa-shield"></i></div>
+                <div class="service-text" style="font-family:'Comic Sans MS',font-size:20px;">100% Secure Payment</div>
+                <div class="service-depicts" style="color:rgb(86, 86, 86)">Lorem ipsum dolor sit amet, consectetur adipi elit.</div>
+            </div>
+            <div class="service">
+                <div class="icon-service"><i class="fa-solid fa-tag"></i></div>
+                <div class="service-text" style="font-family:'Comic Sans MS',font-size:20px;">Daily Offer</div>
+                <div class="service-depicts" style="color:rgb(86, 86, 86)">Lorem ipsum dolor sit amet, consectetur adipi elit.</div>
+            </div>
+            <div class="service">
+                <div class="icon-service"><i class="fa-solid fa-trophy"></i></div>
+                <div class="service-text" style="font-family:'Comic Sans MS',font-size:20px;">Quality Guarantee</div>
+                <div class="service-depicts" style="color:rgb(86, 86, 86)">Lorem ipsum dolor sit amet, consectetur adipi elit.</div>
+            </div>
+        </section>
+        <section id="insta">
+            <img src="images/insta1.jpg" alt="insta1" class="insta-img">
+            <img src="images/insta2.jpg" alt="insta2" class="insta-img">
+            <img src="images/insta3.jpg" alt="insta3" class="insta-img">
+            <img src="images/insta4.jpg" alt="insta4" class="insta-img">
+            <img src="images/insta5.jpg" alt="insta5" class="insta-img">
+            <img src="images/insta6.jpg" alt="insta6" class="insta-img">
+        </section>
+        <section id="contact">
+            <div id="extra-inf">
+                <div class="inf-1">
+                    <img class="logo-inf1" src="images/logo.png" alt="logo">
+                    <div class="logo-extra-inf" style="color: grey ;font-size: 18px;;width:300px">Subscribe to our newsletter to get updates about our grand offers.</div>
+                    <div class="icon-app" >
+                        <div class="icon-app-set" onclick="window.location.href='https://www.facebook.com/phamminhsiudepchai'"><i class="fa-brands fa-facebook"></i></div>
+                        <div class="icon-app-set"><i class="fa-brands fa-twitter"></i></div>
+                        <div class="icon-app-set"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="icon-app-set"><i class="fa-brands fa-youtube"></i></div>
+                        <div class="icon-app-set"><i class="fa-brands fa-pinterest"></i></div>
+                    </div>
+                </div>
+                <div class="inf-2">
+                    <div class="inf-title">Quick Links</div>
+                    <p class="inf-details">Home</p>
+                    <p class="inf-details">About Us</p>
+                    <p class="inf-details">Offer</p>
+                    <p class="inf-details">Services</p>
+                    <p class="inf-details">Contact Us</p>
+                </div>
+                <div class="inf-3">
+                    <div class="inf-title">Help Center</div>
+                    <p class="inf-details">FAQs</p>
+                    <p class="inf-details">Payment</p>
+                    <p class="inf-details">Returns & Refunds</p>
+                    <p class="inf-details">Checkout</p>
+                    <p class="inf-details">Delivery Information</p>
+                </div>
+                <div class="inf-4">
+                    <div class="inf-title">Our Newsletter</div>
+                    <div style="color: grey;width:300px;margin:20px 0;">Subscribe to our newsletter to get updates about our grand offers.</div>
+                    <input type="email" placeholder="Enter Your Email" style="width:300px;height: 50px;border-radius: 40px;padding-left:20px;font-size: 16px;font-family: 'Comic Sans MS',sans-serif;">
+                </div>
+            </div>
+        </section>
+        <hr style="margin:50px 80px 10px 80px;">
+        <footer >
+            <p class="secondary-font">© 2023 Waggy. All rights reserved.</p>
+            <div class="dc_tag">
+                <div style="margin-bottom: 20px;">Free HTML Template by <u><b>TemplatesJungle</b></u></div>
+                <div>Distributed by ThemeWagon</div>
+            </div>
+        </footer>
+    </body>
+    <script>
+//cart-shopping
+        const cart = document.getElementById('cart-shopping');
+        const cart_display = document.getElementById('Cart-Order');
+        const cart_offdisplay = document.getElementById('cart-offdisplay');
+
+        cart_offdisplay.addEventListener('click',()=>{
+            cart_display.classList.toggle('display');
+        });
+
+        cart.addEventListener('click',()=>{
+            cart_display.classList.toggle('display');
+        });
+
+//btn-banner-slide
+        const slides= document.querySelector('.slides');
+        const slide= document.querySelectorAll('.slide');
+        const btnleft= document.querySelector('.btn-left');
+        const btnright= document.querySelector('.btn-right');
+        let index=0;
+
+        const trans_Slide = () => {
+            index++;
+            if(index==slide.length){index=0;}
+            let width=slide[0].offsetWidth;
+            slides.style.transform = `translateX(${width * -1*index}px)`;
+            document.querySelector('.active').classList.remove('active');
+            document.querySelector('.order-'+index).classList.add('active');
+        };
+        let handleEventChangeSlide= setInterval(trans_Slide,5000);
+        btnright.addEventListener('click',()=>{
+            clearInterval(handleEventChangeSlide);
+            trans_Slide();
+            handleEventChangeSlide= setInterval(trans_Slide,5000);
+        });
+        btnleft.addEventListener('click',()=>{
+            clearInterval(handleEventChangeSlide);
+            index--;
+            if(index<0){index=slide.length-1;}
+            let width=slide[0].offsetWidth;
+            slides.style.transform = `translateX(${width * -1*index}px)`;
+            handleEventChangeSlide= setInterval(trans_Slide,5000);
+            document.querySelector('.active').classList.remove('active');
+            document.querySelector('.order-'+index).classList.add('active');
+        });
+
+//filter goods
+        function filterProducts(category)
+        {
+            var items = document.querySelectorAll('.slide2-item');
+            for(var i=0 ; i< items.length;i++){
+                if(category!='all' && !items[i].classList.contains(category)){
+                    items[i].classList.add('show');
+                }
+                else{
+                    items[i].classList.remove('show');
+                }
+            }
+        }
+
+//btn-slide-motto
+        function displayButton(btn){
+            var btns= document.querySelectorAll('.btn-motto');
+                for(var i=0;i<btns.length;i++){
+                if(btns[i].classList.contains(btn)){
+                    btns[i].classList.add('display');
+                }
+                else{
+                    btns[i].classList.remove('display');
+                }
+            }
+        }
+
+//products-display
+        const products= [];
+        async function fetchProducts() {
+            try {
+                const response = await fetch('/products/petclothing');
+                const data = await response.json();
+                data.forEach(product =>{
+                    products.push(product);
+                })
+                renderProducts();
+            } catch(error) {
+                console.error("Error fetching products:",error);
+            }
+        }
+
+        function createItem(product) {
+            return `
+            <div class="slide-item">
+                        <img src="${product.product_linkImage}" alt="item+${product.product_id}" class="item-img">
+                        <p class="item-name">${product.product_name}</p>
+                        <div class="item-rate">
+                            <div class="rate-star">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span style="color: rgb(162, 126, 104); font-family:'Comic Sans MS',sans-serif; letter-spacing: 1px;">5.0</span>
+                            </div>
+                            <p class="item-price">$${product.price}</p>
+                        </div>
+                        <div class="item-option">
+                            <div class="add-to-cart" onclick="window.scrollTo({top:0,behavior:'smooth'});">ADD TO CART</div>
+                            <div class="like" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fa-solid fa-heart"></i></div>
+                        </div>
+                    </div>
+            `
+        }
+        
+        function renderProducts(){
+            const Slide_Item = document.getElementById('slides-items-id')
+            products.forEach(product=>{
+                Slide_Item.innerHTML+=createItem(product);
+            })
+        }
+
+        fetchProducts();
+
+//Greeting-display
+ async function fetch_user_profile() {
+    const token = localStorage.getItem('token'); 
+    try {
+        const token_fake = 'faketoken'
+            const response = await fetch('/user/profile', {
+                method: 'GET',
+                headers: {
+                    'Authorization': `Bearer ${token}`,
+                }
+            });
+            console.log('fetchProfile status:', response.status, response.statusText); 
+            
+            if (!response.ok) { 
+                throw new Error(`Network response was not ok, status: ${response.status}`);
+            }
+            const data = await response.json(); 
+            greeting.innerHTML = `<p>Welcome, ${data.account_name}</p>`;
+        } catch (error) {
+            console.log('Error in loadGreeting:', error);
+        }
+ }
+
+ async function loadGreeting() {         
+    const greeting = document.getElementById('greeting'); 
+    const token = localStorage.getItem('token');
+    console.log('loadGreeting được gọi: token là:', token);
+    if (!token) {
+        greeting.innerHTML = `<p style="font-family:'Comic Sans MS';">Please <a href="login.html"><span style="color:blue;">login</span></a> to continue!</p>`;
+    } else {
+        fetch_user_profile()
+    }
+}
+
+loadGreeting(); // Gọi hàm loadGreeting sau khi khai báo
+
+document.getElementById('logout-btn').addEventListener('click',()=>{
+    const token = localStorage.getItem('token');
+    if(!token) {
+        window.location.href='login.html';
+    }
+    else {
+        const confirmLogout = confirm("Are you sure , you want to logout?");
+        if(confirmLogout) {
+            localStorage.removeItem('token');
+            window.location.href='/auth/register_and_login';
+        }
+    }
+});
+
+    </script>
+</html>

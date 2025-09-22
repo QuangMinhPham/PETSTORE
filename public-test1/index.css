@@ -1,0 +1,780 @@
+
+@font-face {
+    font-family:comic ;
+    src: url(Joynoted\ Demo.ttf);
+}
+body ,html {
+    margin: 0 auto;
+}
+header{
+    font-family: monospace;
+}
+.hearder{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 15px;
+    padding-bottom: 5px;
+}
+.logo{
+    object-fit: none;
+    margin:15px 50px 0px 90px;
+}
+.search{
+    border-radius: 10px;
+    height: 60px;
+    width: 550px;
+    margin: auto;
+    border:1px solid rgba(139, 133, 130, 0.81);
+    font-size: 17px;
+    font-weight:100;
+    padding-left: 30px;
+}
+.contact{
+    text-align: right;
+    margin-right:110px;
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:100;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+h3{
+    font-family: comic;
+    margin-top: 0px;
+    font-weight: 100;
+    color: #2e221a;
+}
+.Main-menu{
+    display: flex;
+    font-family: comic;
+    font-weight: lighter;
+    justify-content: space-between;
+    padding : 5px 25px 0px 50px;
+}
+#choose{
+    font-family: comic;
+    letter-spacing: 1px;
+    padding:0px 5px;
+    border-radius: 5px;
+    border-color: #a4a2a0;
+}
+.menu{
+    display:inline-flex;
+}
+.menu_child{
+    color: rgb(79, 66, 60);
+    text-decoration: none;
+    letter-spacing: 1px;
+    margin:10px 20px 0px 20px;
+}
+
+.menu_child_option {
+    width:70px;
+    /* padding: 10px 0;  */
+    border: none;
+    font-family: comic;
+    font-size: 16px;
+    letter-spacing: 2px;
+    background: none;
+    cursor: pointer;
+}
+.menu_child:hover,.menu_child_option:hover {
+    color: peru;
+}
+.menu_child_option_child {
+    letter-spacing: 4px;
+    color: rgb(69, 62, 58);
+}
+.icon{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.icon_child{
+    margin-right: 30px;
+    text-decoration: none;
+    color: black;
+}
+.icon_child:hover{
+    color: peru;
+    cursor: pointer;
+}
+
+#greeting {
+    font-size: 18px;
+    text-align: end;
+    padding-right: 50px;
+}
+.main-banner{
+    width: 100%;
+    overflow: hidden;  
+    transition: 0.8s;
+    position: relative;
+} 
+.slides{
+    display:flex;
+    width: 100%;
+    padding:0;
+    margin:0;
+}
+.slide{
+    background-image: url("images/background-img.png");
+    display: flex;
+    width: 100%;
+}
+.banner{
+    margin-top: 20px;
+}
+
+.title-banner{
+    width:650px;
+    font-family:'Comic Sans MS', sans-serif;
+    color: rgb(73, 65, 59);
+    font-size: 70px;
+    letter-spacing:3px;
+    margin:10px 0px 10px 40px;
+    padding-right: 410px;
+}
+.btn-banner ,.btn-banner2{
+    background:none;
+    margin:25px 0px 0px 50px;
+    padding:25px 50px;
+    border-radius: 8px;
+    color:#3f352e;
+    border:1px solid black;
+    font-size: 17px;
+    font-family:'Comic Sans MS', sans-serif;
+    letter-spacing: 2px;    
+    transition: background-color 0.5s ease, color 0.5s ease; /* Thêm hiệu ứng chuyển đổi */
+}
+.btn-banner:hover,.btn-banner2:hover{
+    background-color: #2e221a;
+    color:white;
+    cursor: pointer;
+}
+.btn{
+    font-size: 35px;
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    cursor:pointer;
+    color: rgb(88, 56, 43);
+    transition: 0.2s;
+    border-radius: 40%;
+}
+.btn-left{
+    left:0;
+    margin-left:20px;
+    padding-left:20px;
+}
+.btn-right{
+    right:0;
+    margin-right:20px;
+    padding-right:20px;
+}
+.btn:hover{
+    font-size: 30px;
+    background-color: peru;
+    color:white;
+    border-radius:50%;
+    padding:20px 25px;
+}   
+.order_slide{
+    display: flex;
+    position: absolute;
+    bottom: 8%;
+    right:45%;
+}
+.order{
+    border:1px solid rgb(113, 75, 37);
+    padding:7px;
+    border-radius: 50%;
+    margin: 7px;
+    transition: 0.5s;
+}
+.active{
+    background-color: #322b25;
+}
+.animals{
+    display: flex;
+    justify-content: center;
+    margin-top: 95px;
+    margin-bottom: 95px;
+}
+.animals-shop{
+    margin:10px 80px;
+    text-align: center;
+    font-family:'Comic Sans MS', sans-serif;
+    color:rgb(80, 71, 63);
+}
+.animals-icon{
+    font-size: 78px;
+    color:rgb(80, 71, 63);
+    margin-bottom: 0px;
+    transition: 400ms;
+}
+.animals-icon:hover{
+    color:peru;
+    cursor: pointer;
+}
+.animals-icon-name{
+    font-size: 24px;
+    margin-top: 5px;
+}
+.pet-clothing , .pet-foodies{
+    display: flex;
+    justify-content: space-between;
+    margin:80px 100px 30px 130px;
+    
+}
+.pet-shopping-title{
+    font-size: 60px;
+    font-family: 'Comic Sans MS',sans-serif;
+    letter-spacing: 2px;
+    margin-top:10px;
+    color:#3f352e;
+}
+.slide-show-items{
+    margin-bottom: 165px;
+}
+.slides-items{
+    display: flex;
+    margin-left: 120px;
+    width: 1300px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.slides-items::-webkit-scrollbar {
+    width: 4px; 
+    height: 4px; 
+}
+.slides-items:hover::-webkit-scrollbar {
+    width: 10px; 
+    height: 10px; 
+}
+.slides-items::-webkit-scrollbar-track {
+    background: #e9e2e2;
+    border-radius: 10px; 
+}
+.slides-items::-webkit-scrollbar-thumb {
+    background: #888; 
+    border-radius: 10px; 
+}
+.slides-items::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+    cursor: pointer;
+}
+
+.slide-item , .slide2-item,.slide3-item{
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+}
+.item-option{
+    display: flex;
+}
+.item-img{
+    border-radius: 15px;
+    width:310px;
+    height: 283px;
+    background-color: rgb(46, 28, 5);
+}
+.item-name{
+    font-family: 'Comic Sans MS',sans-serif;
+    font-size: 25px;
+    color:#52473e;
+    letter-spacing: 1px;
+    margin: 5px;
+}
+.rate-star{
+    letter-spacing: 4px;
+    margin-top: 0px;
+    color:peru;
+    margin-bottom: 0px;
+}
+.item-price{
+    font-size: 28px;
+    font-family:'Comic Sans MS',sans-serif;
+    letter-spacing: 1px;
+    color:peru;
+    font-weight: light;
+    margin: 8px 0px;
+}
+.add-to-cart ,.like{
+    padding:13px 25px 18px 25px;
+    color:#3f332a;
+    border: 1px solid rgb(159, 151, 140);
+    font-family: 'Comic Sans MS',sans-serif;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.like{
+    margin-left: 20px;
+}
+.add-to-cart:hover,.like:hover{
+    background-color: #382d26;
+    color:white;
+    cursor: pointer;
+}
+.grid-items{
+    display:grid;
+    margin: 0px 80px 50px 120px;
+    grid-template-columns: repeat(4,1fr);
+    /* grid-template-columns: auto auto; */
+    grid-row-gap: 40px;
+}
+.slide2-item{
+    display: block;
+    transform: scale(1);
+    opacity: 1;
+    transition: opacity 1s ease , transform 1s ease;
+
+}
+.slide2-item.show{
+    display:none;
+    transform: scale(0.2);
+    opacity: 0;
+    transition: opacity 1s ease , transform 1s ease;
+}
+.btn-filter{
+    margin-top: 20px;
+    padding: 15px 25px;
+    border-radius: 50%;
+    font-family: 'Comic Sans MS',sans-serif;
+    letter-spacing: 1px;
+    font-weight: 500;
+    background-color: white ;
+    color: #30241d;
+    transition: 0.3s;
+}
+.btn-filter:hover{
+    background-color: peru;
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+#banner2{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    justify-items: center;
+    align-items: center;
+    grid-column-gap: 0px;
+    background-image: url(images/background-img.png);
+    margin:150px 0px;
+}
+.banner2-title{
+    margin-left: 150px;
+    font-size: 25px;
+    color:peru;
+}
+.banner2-title-text{
+    width:300px;
+    font-size:75px;
+    color:#574d46;
+    font-family: 'Comic Sans MS',sans-serif;
+    letter-spacing: 3px;
+    font-weight: 100;
+}
+.btn-banner2{
+    margin:50px 0px;
+}
+.banner2-img{
+}
+#motto{
+    margin:150px auto;
+    width:65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#motto-slide-show{
+   display: flex;
+   flex-direction: row;
+   flex: 1 0 100%;
+   overflow-x: auto;
+   overflow: hidden;
+}
+#motto-slide-show::-webkit-scrollbar{
+    display: none;
+}
+.motto{
+    display: grid; 
+    grid-template-columns: 1fr 4fr;
+    justify-items: end;
+    align-items: center;
+    flex: 1 0 100%;
+}
+.icon-decorate{
+    font-size: 150px;
+    color: peru;
+    padding:0px 5px;
+}
+.motto-text{
+    font-family: 'Comic Sans MS',sans-serif;
+    font-size: 30px;
+    text-align: justify;
+    font-weight: 10;
+    line-height: 2;
+    color:#52473e;
+}
+.motto-author{
+    font-size: 19px;
+    font-family: 'Comic Sans MS',sans-serif;
+}
+a{
+    text-decoration: none; /* Loại bỏ gạch chân */
+    color: inherit;        /* Sử dụng màu chữ thừa kế từ phần tử cha */
+    font-weight: normal;   /* Đặt lại độ đậm của chữ */
+    font-style: normal;    /* Đặt lại kiểu chữ (không in nghiêng) */
+    background: none;      /* Loại bỏ màu nền (nếu có) */
+    border: none;          /* Loại bỏ viền (nếu có) */
+    padding: 0;            /* Loại bỏ khoảng cách bên trong (nếu có) */
+    margin: 0;     
+}
+.motto-nav{
+    display: flex;
+    
+}
+
+.btn-motto {
+    display: inline-block; 
+    padding: 7px;             
+    border: 1px solid #2e221a;
+    border-radius: 50%;    
+    margin: 0px 7px; 
+    transform:scale(0.9);  
+    transition: 0.3s;     
+}
+.btn-motto:hover {
+    background-color: #85786c;
+}
+.btn-motto.display{
+    background-color: #382d26;
+    transform: scale(1.2);
+}
+#register{
+    background-image: url('images/background-img.png');
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-family: 'Comic Sans MS',sans-serif;
+    margin: 150px 0;
+    padding: 60px 0px 120px 0px;
+}
+.register-text{
+    font-size: 60px;
+    line-height: 25px;
+}
+.register-type{
+    display:block;
+    margin: 10px;
+    width:600px;
+    height:60px;
+    padding-left: 15px;
+    font-family: comic;
+    letter-spacing: 3px;
+    font-size: 20px;
+    border-radius: 5px;
+    border:1px solid rgb(192, 190, 190);
+}
+.register-btn{
+    width:615px;
+    margin-top: 10px;
+    height:50px;
+    background-color: #3b3937;
+    text-align: center;
+    padding-top: 25px;
+    font-size:20px;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    color: rgb(244, 242, 238);
+    transition: 200ms;
+}
+.register-btn:hover{
+    background-color: #343231;
+    cursor: pointer;
+}
+
+.shadows-into-light-regular {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+.blog-daily{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin-right:15px
+}
+.blog-daily-image{
+    position: relative;
+}
+.blog-img-status{
+    border-radius: 20px;
+}
+.blog-img-tag{
+    position: absolute;
+    top:0;
+    font-size: 30px;
+    color:peru;
+    margin:10px ;
+    background-color: rgb(255, 255, 255);
+    width:30px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+.blog-daily-cap{
+    font-family: 'Comic Sans MS',sans-serif;
+    font-size: 25px;
+    width: 420px;
+    margin:20px 0px;
+}
+.blog-daily-depicts{
+    width: 420px;
+    color:rgb(77, 76, 76);
+    font-family: 'Shadows Into Light', cursive;    font-size:20px;
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+.blog-daily-link{
+    margin-top:20px;
+    text-decoration: underline;
+    color:grey;
+    font-size: 20px;
+    font-family:cursive;
+}
+.blog-story{
+    display:flex;
+    justify-content: center;
+}
+.icon-service{
+    color: peru;
+    display: inline-block;
+    padding:15px;
+    text-align: center;
+    border-radius:50%;
+    border:1px solid rgb(185, 185, 185);
+    width: 50px; /* Đảm bảo phần tử bao quanh là hình vuông */
+    height: 50px; /* Đảm bảo phần tử bao quanh là hình vuông */
+    line-height: 50px; /* Để icon nằm giữa theo chiều dọc */
+    font-size: 22px;
+}
+
+#service-center{
+    width:80%;
+    margin:120px auto; 
+    display:grid;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: repeat(4,1fr);
+    grid-column-gap: 50px;
+    margin-left: 110px;
+}
+.service{
+    display: flex;
+    flex-direction: column;
+    width:300px;
+}
+.service-text{
+    font-family: 'Comic Sans MS',sans-serif;
+    font-size: 28px;
+    margin: 15px 0;
+}
+.service-depicts{
+    font-size: 22px;
+}
+#insta{
+    display:flex;
+    max-width: 100%;
+    margin-bottom: 120px;
+}
+.insta-img{
+    flex:1;
+    width:200px;
+    margin:0 1px;
+    border-radius: 10px;
+}
+#extra-inf{
+    display: flex;
+    width: 90%;
+    margin:auto auto ;
+    margin-bottom: 80px;
+    justify-content: space-between;
+    font-family: comic;
+    letter-spacing: 1px;
+}
+.infr-1{
+    display: flex;
+    flex-direction: column;
+}
+.inf-title{
+    font-size: 28px;
+    font-family: 'Comic Sans MS',sans-serif;
+    color: #483a31;
+}
+.icon-app{
+    display: flex;
+    flex-direction: row;
+}
+.icon-app-set{
+    font-size: 25px;
+    margin-right: 10px;
+    padding:5px 10px;
+    margin-top: 10px;
+    border-radius: 50%;
+}
+.icon-app-set:hover{
+    cursor:pointer;
+    background-color: #2e221a;
+    color:white;
+}
+footer{
+    width: 85%;
+    margin:0px auto 20px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.dc_tag{
+    font-size: 20px;
+    color:rgb(108, 107, 107);
+}
+#contact{
+    background-image:linear-gradient(white,wheat,white);
+    padding: 50px 0;
+}
+
+
+.Cart-Order {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    justify-content: start;
+    width: 400px;
+    height: 95vh;
+    margin: 0 auto; 
+    padding : 15px;
+    background-color: white;
+    right: -430px; 
+    transition: right 0.3s ease;
+    box-shadow: -4px 0px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.Cart-Order.display{
+    right:0;
+}
+
+.cart-order-overall {
+    display:flex;
+    justify-content: space-between;
+    padding :0px 15px;
+    align-items: center;
+}
+
+.cart-title {
+    color:peru;
+}
+
+.cart-order-num {
+    background-color: peru;
+    color: white;
+    padding: 10px 15px;
+    border-radius : 50%;
+    font-size: 22px;
+}
+
+.cart-details {
+    display:flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.cart-product {
+    display: flex;
+    padding: 10px 18px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+.product-name-and-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.product-name {
+    font-family: 'Comic  Sans MS', cursive;
+    font-size : 15px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    color: rgb(50, 50, 50);
+    
+}
+
+.product-price {
+    font-family: 'Comic Sans MS';
+    font-weight: 100;
+    color:rgb(50, 50, 50);
+}
+
+.cart-total-payment {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15px;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+.cart-total {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.checkout-payment-btn {
+    margin-top: 10px;
+    font-family: 'Comic San MS';
+    font-size: 18px ;
+    padding:20px;
+    border-radius: 8px;
+    background-color: rgb(213, 151, 89);
+    color:white;
+    border:none;
+    transition:background-color 0.3s ease;
+}
+
+.checkout-payment-btn:hover {
+    background-color: peru;
+    cursor: pointer;
+}
+
+#cart-offdisplay {
+    width:fit-content;
+    padding:10px;
+    margin:0 auto;
+    border: none;
+    background-color:transparent;
+    color: grey;
+    font-size: 20px;
+}
+
+#cart-offdisplay:hover {
+    cursor: pointer;
+    color:#2e221a;
+}
+
+#cart-offdisplay:active {
+    border: 4px solid rgb(134, 206, 234);
+    border-radius: 10px;
+}

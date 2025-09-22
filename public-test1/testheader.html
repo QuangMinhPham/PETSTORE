@@ -1,0 +1,38 @@
+<!DOCTYPE html>  
+<html lang="vi">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Yêu cầu API với Authorization</title>  
+    
+</head>  
+<body> 
+    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FLovelyMimiFP&tabs=timeline&width=1000&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="1000" height="600" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe> 
+    <h1>Yêu cầu API với Authorization</h1>  
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/bAKFaBgkh1Q?si=dZzD85pONEhIiplK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <script>  
+        const url = 'http://localhost:3000/admin/profile';  
+        const token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjozLCJhY2NvdW50X25hbWUiOiJQaOG6oW0gUXVhbmcgTWluaCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTczMzM2NTM3MiwiZXhwIjoxNzMzMzcyNTcyfQ.MTVbddMVD1CYbK-pvn-tbC6xFPXm_55stFHizqy8QwE';  // Thay thế bằng token thực tế  
+
+        fetch(url, {  
+            method: 'GET',  // Phương thức là GET  
+            headers: {  
+                'Authorization': `Bearer ${token}`,  // Thêm header Authorization  
+                'Content-Type': 'application/json'  // Nếu cần thiết  
+            }  
+        })  
+        .then(response => {  
+            if (!response.ok) {  
+                throw new Error('Network response was not ok ' + response.statusText);  
+            }  
+            return response.json();  // Chuyển đổi phản hồi thành JSON  
+        })  
+        .then(data => {  
+            console.log(data);  // Xử lý dữ liệu nhận được  
+        })  
+        .catch(error => {  
+            console.error('Error:', error);  // Xử lý lỗi  
+        });  
+    </script>  
+</body>  
+</html>

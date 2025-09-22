@@ -1,0 +1,109 @@
+body {
+    margin: 0 auto;
+}
+
+.Cart-Order {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    justify-content: start;
+    width: 400px;
+    height: 95vh;
+    margin: 0 auto; 
+    padding : 15px;
+    background-color: white;
+    right: -430px; 
+    transition: right 0.3s ease;
+    box-shadow: -4px 0px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.Cart-Order.display{
+    right:0;
+}
+
+.cart-order-overall {
+    display:flex;
+    justify-content: space-between;
+    padding :0px 15px;
+    align-items: center;
+}
+
+.cart-title {
+    color:peru;
+}
+
+.cart-order-num {
+    background-color: peru;
+    color: white;
+    padding: 10px 15px;
+    border-radius : 50%;
+    font-size: 22px;
+}
+
+.cart-details {
+    display:flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.cart-product {
+    display: flex;
+    padding: 10px 18px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+.product-name-and-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.product-name {
+    font-family: 'Comic  Sans MS', cursive;
+    font-size : 15px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    color: rgb(50, 50, 50);
+    
+}
+
+.product-price {
+    font-family: 'Comic Sans MS';
+    font-weight: 100;
+    color:rgb(50, 50, 50);
+}
+
+.cart-total-payment {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15px;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+.cart-total {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.checkout-payment-btn {
+    margin-top: 10px;
+    font-family: 'Comic San MS';
+    font-size: 18px ;
+    padding:20px;
+    border-radius: 8px;
+    background-color: rgb(213, 151, 89);
+    color:white;
+    border:none;
+    transition:background-color 0.3s ease;
+}
+
+.checkout-payment-btn:hover {
+    background-color: peru;
+    cursor: pointer;
+}

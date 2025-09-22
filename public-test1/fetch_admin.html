@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    hello fetch admin
+    <script>
+        async function fetch_admin (){
+            const response = await fetch('/admin/profile',
+                {
+                    method: 'GET',
+                    headers: {
+                        'Authorization' : 'Bearer ' + localStorage.getItem('token'),
+                }
+            }
+            )
+        }
+    </script>
+</body>
+</html>

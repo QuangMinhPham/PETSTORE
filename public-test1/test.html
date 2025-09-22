@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link  rel="stylesheet" href="test.css">
+
+    <title>Document</title>
+</head>
+<body>
+    <a class="icon_child" id='cart-shopping'>adsas<i class="fa-solid fa-cart-shopping"></i></a>
+
+    <section class="Cart-Order" id="Cart-Order">
+        <div class="cart-order-overall">
+            <h1 class="cart-title">Your Cart</h1>
+            <span class="cart-order-num">2</span>
+        </div>
+        <div class="cart-details">
+            <div class="cart-product" id="cart-product-1">
+                <div class="product-name-and-description">
+                    <h4 class="product-name">Grey Hoodie</h4>
+                    <small class="product-description">Brief description</small>
+                </div>
+                <span class="product-price">$12</span>
+            </div>
+            <div class="cart-product" id="cart-product-2">
+                <div class="product-name-and-description">
+                    <h4 class="product-name">Dog Food</h4>
+                    <small class="product-description">Brief description</small>
+                </div>
+                <span class="product-price">$8</span>
+            </div>
+            <div class="cart-total-payment">
+                <h4 class="cart-total">Total(USD)</h4>
+                <span class="cart-total">$20</span>
+            </div>
+            <button class="checkout-payment-btn">Continue to checkout</button>
+        </div>
+    </section>
+    <script>
+        const cart = document.getElementById('cart-shopping');
+        const cart_display = document.getElementById('Cart-Order');
+        cart.addEventListener('click',()=>{
+            cart_display.classList.toggle('display');
+        });
+    </script>
+</body>
+</html>
